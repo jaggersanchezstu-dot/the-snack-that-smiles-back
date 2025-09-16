@@ -1,0 +1,272 @@
+/* This styles the entire webpage body */
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  transition: all 0.3s ease; /* Makes changes smooth and animated */
+}
+
+/* Main container that holds everything */
+.container {
+  max-width: 800px;
+  margin: 0 auto; /* Centers the container on the page */
+  padding: 30px;
+  min-height: 100vh; /* Takes up the full height of the screen */
+  transition: background-color 0.5s ease; /* Smooth color transitions */
+}
+
+/* Main title styling */
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 3em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Adds a shadow behind text */
+  margin-bottom: 30px;
+}
+
+/* The box that shows our magic text */
+.magic-display {
+  background: rgba(255, 255, 255, 0.9); /* White background that's slightly see-through */
+  padding: 30px;
+  border-radius: 20px; /* Makes corners rounded */
+  text-align: center;
+  margin: 30px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Adds a drop shadow */
+  border: 3px solid white;
+}
+
+.magic-display h2 {
+  color: #333;
+  font-size: 1.8em;
+  margin: 0;
+}
+
+/* Click counter display */
+.click-counter {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  margin: 20px 0;
+  border: 2px solid white;
+}
+
+.click-counter p {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #333;
+}
+
+/* Container that holds all the buttons */
+.buttons-container {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  margin: 30px 0;
+}
+
+.buttons-container h3 {
+  color: white;
+  text-align: center;
+  margin: 30px 0 15px 0;
+  font-size: 1.5em;
+}
+
+/* Basic button styling - all buttons start with this */
+.magic-button {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 1.1em;
+  font-weight: bold;
+  padding: 15px 25px;
+  margin: 10px;
+  border: none; /* Removes default border */
+  border-radius: 25px; /* Makes buttons pill-shaped */
+  cursor: pointer; /* Changes mouse cursor to pointer when hovering */
+  transition: all 0.3s ease; /* Smooth animations when hovering */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effect - happens when you move mouse over button */
+.magic-button:hover {
+  transform: translateY(-3px); /* Moves button up slightly */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); /* Bigger shadow */
+}
+
+/* Active effect - happens when you click button */
+.magic-button:active {
+  transform: translateY(0); /* Moves button back down */
+}
+
+/* Different colors for different buttons */
+.magic-button.red {
+  background: linear-gradient(45deg, #ff6b6b, #ff8e8e); /* Gradient from dark red to light red */
+  color: white;
+}
+
+.magic-button.blue {
+  background: linear-gradient(45deg, #4ecdc4, #7fdddd);
+  color: white;
+}
+
+.magic-button.green {
+  background: linear-gradient(45deg, #96ceb4, #b8e6d1);
+  color: white;
+}
+
+.magic-button.purple {
+  background: linear-gradient(45deg, #a8e6cf, #dcedc8);
+  color: #333;
+}
+
+.magic-button.orange {
+  background: linear-gradient(45deg, #feca57, #ffd93d);
+  color: #333;
+}
+
+.magic-button.pink {
+  background: linear-gradient(45deg, #ff9ff3, #f368e0);
+  color: white;
+}
+
+.magic-button.reset {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  border: 2px solid white;
+}
+
+/* Instructions section */
+.instructions {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  margin: 30px 0;
+  border-left: 5px solid #667eea; /* Colored left border */
+}
+
+.instructions h3 {
+  color: #333;
+  margin-top: 0;
+}
+
+.instructions ul {
+  color: #555;
+  line-height: 1.6; /* Makes text easier to read */
+}
+
+.instructions li {
+  margin: 10px 0;
+  padding: 5px 0;
+}
+
+/* Responsive design - makes it work on phones and tablets */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+  }
+  
+  h1 {
+    font-size: 2.2em;
+  }
+  
+  .magic-button {
+    display: block; /* Makes buttons stack vertically */
+    width: 90%;
+    margin: 10px auto;
+  }
+}
+
+/* Challenge tracking styles */
+.challenges {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  margin: 30px 0;
+  border-left: 5px solid #ff6b6b;
+}
+
+.challenges h3 {
+  color: #333;
+  margin-top: 0;
+}
+
+.challenge-list {
+  display: grid;
+  gap: 20px;
+}
+
+.challenge {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.challenge h4 {
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+.challenge p {
+  color: #555;
+  margin: 8px 0;
+}
+
+/* Status indicators */
+.status-broken {
+  background: #ff6b6b;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.status-incomplete {
+  background: #feca57;
+  color: #333;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.status-missing {
+  background: #a8a8a8;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.status-complete {
+  background: #96ceb4;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+  animation: celebrate 0.5s ease;
+}
+
+@keyframes celebrate {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.status-bonus {
+  background: #764ba2;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+/* CHALLENGE: Try changing these values and see what happens!
+   - Change button colors by modifying the gradient values
+   - Modify border-radius values to make buttons more/less rounded
+   - Change the transition timing to make hover effects faster/slower
+   - Add new button classes with different colors
+*/
